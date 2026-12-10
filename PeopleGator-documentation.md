@@ -270,7 +270,7 @@ if job is None:
 
 A representative page with a photograph and caption is shown below before and after the PeopleGator renderer. The annotated page uses a face region with sample landmark coordinates and a name supplied in the layout. The renderer draws a blue bounding box, marks the two eyes, nose and two mouth corners, and prints the recorded name above the box when present. The overlay is drawn on a copy of the input image.
 
-![Original example page with a NASA portrait and caption, alongside the PeopleGator JPEG output with a blue face box and five colored landmark markers.](https://github.com/LIBCAS/PeopleGator/blob/issue/170-release-manuals/docs/images/face-render-example.jpg)
+![Original example page with a NASA portrait and caption, alongside the PeopleGator JPEG output with a blue face box and five colored landmark markers.](https://github.com/LIBCAS/PeopleGator/blob/develop/docs/images/face-render-example.jpg)
 
 Photograph from NASA's public-domain collection, distributed as [scikit-image's astronaut sample](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
 
