@@ -1,5 +1,3 @@
-# PeopleGator documentation
-
 **[User documentation](#user-documentation)**
 
 1. [General information](#1-general-information)
